@@ -59,7 +59,8 @@ Expense-Tracker-App/
 ### 💻 Dashboard
 ![Dashboard](images/dashboard.png)
 ![Dashboard](images/dashboard1.png)
-![Dashboard](images/dashboard.2png)
+![Dashboard](images/dashboard2.png)
+
 
 ---
 
